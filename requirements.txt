@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+psycopg2-binary
+asyncpg
+sqlalchemy
+pgvector
+duckdb
+google-genai
+sentence-transformers
+pydantic
+pydantic-settings
+tree-sitter
+tree-sitter-python
+python-dotenv
